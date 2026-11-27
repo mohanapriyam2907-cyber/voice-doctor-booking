@@ -1,0 +1,9 @@
+services:
+  voice-doctor-booking:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voice-doctor-booking
+    ports:
+      - "8080:80"
+    restart: unless-stopped
