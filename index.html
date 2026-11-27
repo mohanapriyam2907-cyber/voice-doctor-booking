@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A voice-first sample doctor appointment booking prototype.">
+  <title>Voice Doctor Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">HEALTHCARE ACCESS · PROTOTYPE</p>
+      <h1>Doctor Appointment Booking</h1>
+      <p class="intro">Book a sample appointment by speaking. You can also type if you prefer.</p>
+    </header>
+
+    <section class="language-panel" aria-label="Language settings">
+      <label for="language">Choose your language</label>
+      <select id="language">
+        <option value="en-IN">English</option>
+        <option value="ta-IN">தமிழ் (Tamil)</option>
+        <option value="hi-IN">हिन्दी (Hindi)</option>
+        <option value="te-IN">తెలుగు (Telugu)</option>
+      </select>
+      <span id="support-note">Voice recognition works best in a supported browser such as Chrome.</span>
+    </section>
+
+    <section class="conversation" aria-live="polite">
+      <div class="assistant">
+        <span class="tag">APP</span>
+        <p id="assistant-message">Press “Start speaking” to hear the first booking question. Then press it again to answer by voice.</p>
+      </div>
+      <div class="user">
+        <span class="tag">YOU</span>
+        <p id="user-message">Your spoken answer will appear here.</p>
+      </div>
+    </section>
+
+    <section class="progress" aria-label="Booking progress">
+      <div class="progress-top"><span>Booking progress</span><span id="step-label">Not started</span></div>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+    </section>
+
+    <section class="controls">
+      <button id="start-btn" class="primary">🎙 Start speaking</button>
+      <button id="repeat-btn" class="secondary">🔊 Repeat</button>
+      <button id="reset-btn" class="secondary">Start over</button>
+    </section>
+
+    <section class="manual">
+      <label for="typed-answer">Or type your answer here</label>
+      <div class="manual-row">
+        <input id="typed-answer" type="text" placeholder="Type your answer..." autocomplete="off">
+        <button id="send-btn" class="secondary">Send</button>
+      </div>
+      <p id="status" role="status">Ready when you are.</p>
+    </section>
+
+    <section id="booking-card" class="booking-card hidden">
+      <h2>Sample booking summary</h2>
+      <dl>
+        <div><dt>Doctor</dt><dd id="summary-doctor">—</dd></div>
+        <div><dt>Location</dt><dd id="summary-location">—</dd></div>
+        <div><dt>Date</dt><dd id="summary-date">—</dd></div>
+        <div><dt>Time</dt><dd id="summary-time">—</dd></div>
+      </dl>
+      <p class="demo-warning">Demonstration only. This is not a real appointment and no clinic has received a booking.</p>
+    </section>
+
+    <footer>
+      <p>Student prototype · Uses sample clinic information · No personal medical information is collected.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

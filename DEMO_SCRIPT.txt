@@ -1,0 +1,25 @@
+YOUTUBE DEMO SCRIPT (about 2 minutes)
+
+0:00–0:15 — Introduction
+"Hello, my project is a voice-based doctor appointment booking app. I chose Healthcare Access because some elderly people and people in villages find it difficult to type or use English apps."
+
+0:15–0:30 — Show the app
+"This is the home screen. The user can choose English, Tamil, Hindi or Telugu. The main task is done by speaking. There is also a typing option as a backup."
+
+0:30–1:35 — Demonstrate the flow
+[Choose English and press Start speaking.]
+Say: "I want to book a doctor appointment."
+When asked, say: "General doctor."
+For location, say: "Vellanur."
+For date, say: "Tomorrow."
+For time, say: "10 AM."
+Show the summary and say: "Confirm."
+
+1:35–1:55 — Explain accessibility
+"The app speaks the questions and reads the choices. If it does not understand, the user can repeat, use the repeat button, or type an answer. It supports several Indian languages, although recognition accuracy depends on the browser and speaking conditions."
+
+1:55–2:10 — Be honest about the prototype
+"This is a prototype with sample clinic information. It does not make real hospital bookings. A future version could connect with verified clinics and real appointment availability."
+
+2:10–2:20 — Closing
+"My aim is to make the first step of booking a doctor appointment easier by allowing people to speak in a language they are comfortable with."
